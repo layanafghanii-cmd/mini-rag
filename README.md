@@ -17,3 +17,24 @@ $ conda create -n mini-rag python=3.8
 ```bash
 $ conda activate mini-rag
 ```
+
+## Installation 
+
+### Install the required packages
+
+```bash
+$ pip install fastapi==0.110.2
+$ pip install "uvicorn[standard]"==0.29.0
+$ pip install python-multipart==0.0.9
+```
+
+### setup the environment variables
+
+```bash
+$ cp .env.example .env
+```
+
+set your environment variables in the `.env` file. like `OPENAI_API_KEY` value.
+
+
+
